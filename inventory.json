@@ -1,7 +1,7 @@
 {
   "dealership": "Vaughan Chrysler",
-  "generated_at": "2026-11-18T17:06:38",
-  "vehicle_count": 273,
+  "generated_at": "2026-12-10T08:58:37",
+  "vehicle_count": 296,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -354,14 +354,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Pacifica2027 Chrysler",
-      "vin": "2C4RC3GGXVR604851",
-      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/9c9fc8a9e472.html",
-      "condition": "new",
-      "price": 66207.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Pacifica SELECT2027 Chrysler",
       "vin": "2C4RC1BG5VR626140",
       "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/a898a5948f1f.html",
@@ -378,27 +370,43 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Pacifica SELECT2027 Chrysler",
+      "vin": "2C4RC1BG1VR644098",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/b5f0d718a2b0.html",
+      "condition": "new",
+      "price": 54017.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Pacifica SELECT2027 Chrysler",
+      "vin": "2C4RC1BG6VR644100",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/f8fd0d1446e4.html",
+      "condition": "new",
+      "price": 57652.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Pacifica SELECT AWD2027 Chrysler",
+      "vin": "2C4RC3BG6VR644772",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/b40136e277e5.html",
+      "condition": "new",
+      "price": 64697.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Pacifica SELECT2027 Chrysler",
+      "vin": "2C4RC1BG4VR618630",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/25d8adf77003.html",
+      "condition": "new",
+      "price": 61237.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Charger 2-Door SCAT PACK PLUS2026 Dodge",
       "vin": "2C3CDAMP5TR216245",
       "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/5a616c56d9d8.html",
       "condition": "new",
       "price": 76600.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Charger 2-Door SCAT PACK2026 Dodge",
-      "vin": "2C3CDAMP4TR235031",
-      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/51ad5c51f10a.html",
-      "condition": "new",
-      "price": 63120.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Charger 2-Door SCAT PACK2026 Dodge",
-      "vin": "2C3CDAMP6TR235029",
-      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/10e0ab9e1b54.html",
-      "condition": "new",
-      "price": 63120.0,
       "price_currency": "CAD"
     },
     {
@@ -486,7 +494,7 @@
       "vin": "1C4RDJDG3TC267161",
       "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/ac3863a96e09.html",
       "condition": "new",
-      "price": 60188.0,
+      "price": 60197.0,
       "price_currency": "CAD"
     },
     {
@@ -495,6 +503,30 @@
       "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/dfbc078ef51b.html",
       "condition": "new",
       "price": 82747.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Durango GT PLUS2027 Dodge",
+      "vin": "1C4RDJDG8VC608900",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/0213b160d91b.html",
+      "condition": "new",
+      "price": 72795.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Durango GT HEMI V8 PREMIUM2027 Dodge",
+      "vin": "1C4SDJCT4VC609428",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/00fae0277c0d.html",
+      "condition": "new",
+      "price": 83271.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Durango GT PLUS2027 Dodge",
+      "vin": "1C4RDJDG2VC617236",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/41daf3423b7c.html",
+      "condition": "new",
+      "price": 70995.0,
       "price_currency": "CAD"
     },
     {
@@ -811,14 +843,6 @@
     },
     {
       "name": "Compass NORTH2026 Jeep",
-      "vin": "3C4NJDBN0TT208860",
-      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/9e2da4e5d84c.html",
-      "condition": "new",
-      "price": 44092.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Compass NORTH2026 Jeep",
       "vin": "3C4NJDBNXTT235077",
       "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/9c4f98b75bd7.html",
       "condition": "new",
@@ -923,14 +947,6 @@
     },
     {
       "name": "Gladiator WILLYS2026 Jeep",
-      "vin": "1C6PJTAG4TL177041",
-      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/b4adc6548e18.html",
-      "condition": "new",
-      "price": 52522.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Gladiator WILLYS2026 Jeep",
       "vin": "1C6PJTAG2TL180746",
       "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/5397f8a4953d.html",
       "condition": "new",
@@ -1027,14 +1043,6 @@
     },
     {
       "name": "Grand Cherokee ALTITUDE2026 Jeep",
-      "vin": "1C4RJHAR1TC284659",
-      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/62862fa598cf.html",
-      "condition": "new",
-      "price": 60302.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Grand Cherokee ALTITUDE2026 Jeep",
       "vin": "1C4RJHARXTC284658",
       "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/dd9cb4ecb0bf.html",
       "condition": "new",
@@ -1090,19 +1098,19 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Grand Cherokee SUMMIT2026 Jeep",
-      "vin": "1C4RJHAR0T8582817",
-      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/0c82a1108a73.html",
+      "name": "Grand Cherokee LIMITED2027 Jeep",
+      "vin": "1C4RJHAR9V8193953",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/86858a549f31.html",
       "condition": "new",
-      "price": 85497.0,
+      "price": 76997.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Grand Cherokee SUMMIT2027 Jeep",
-      "vin": "1C4RJHAR8V8165951",
-      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/86b77a93ca9e.html",
+      "name": "Grand Cherokee LIMITED2027 Jeep",
+      "vin": "1C4RJHAR7VC609091",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/bbf4acc05114.html",
       "condition": "new",
-      "price": 90402.0,
+      "price": 77642.0,
       "price_currency": "CAD"
     },
     {
@@ -1159,6 +1167,38 @@
       "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/7cac5b4c8afd.html",
       "condition": "new",
       "price": 100962.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Wrangler 4-Door MOAB 3922026 Jeep",
+      "vin": "1C4RJXSJXTW276125",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/70398f02bafc.html",
+      "condition": "new",
+      "price": 102672.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Wrangler 4-Door RUBICON2026 Jeep",
+      "vin": "1C4PJXFG8TW228855",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/dda3ff588c1f.html",
+      "condition": "new",
+      "price": 71102.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Wrangler 4-Door WILLYS 3922026 Jeep",
+      "vin": "1C4RJXSJ7TW327824",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/cac992da7762.html",
+      "condition": "new",
+      "price": 102336.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Wrangler 4-Door WILLYS 3922026 Jeep",
+      "vin": "1C4RJXSJ9TW327825",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/7d07c0355c01.html",
+      "condition": "new",
+      "price": 102336.0,
       "price_currency": "CAD"
     },
     {
@@ -1226,33 +1266,97 @@
       "price_currency": "CAD"
     },
     {
-      "name": "1500 SPORT2026 Ram",
-      "vin": "3C6SRFVPXT4172410",
-      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/dd9dc8ed8b9b.html",
+      "name": "Wrangler 4-Door SAHARA2027 Jeep",
+      "vin": "1C4PJXEG5VW614573",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/8671420baa06.html",
       "condition": "new",
-      "price": 70472.0,
+      "price": 74542.0,
       "price_currency": "CAD"
     },
     {
-      "name": "1500 SPORT2026 Ram",
-      "vin": "3C6SRFVP7T4172459",
-      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/44d86b0fed5e.html",
+      "name": "Wrangler 4-Door SAHARA2027 Jeep",
+      "vin": "1C4PJXEG0VW616604",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/08c8f100a111.html",
       "condition": "new",
-      "price": 68082.0,
+      "price": 74437.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Wrangler 4-Door SAHARA2027 Jeep",
+      "vin": "1C4PJXEG7VW616602",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/32885f9b9e0d.html",
+      "condition": "new",
+      "price": 71176.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Wrangler 4-Door WILLYS2027 Jeep",
+      "vin": "1C4RJXDGXVW616572",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/8352e9c414b6.html",
+      "condition": "new",
+      "price": 79637.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Wrangler 4-Door WILLYS2027 Jeep",
+      "vin": "1C4PJXDG3VW616601",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/f6c96179f7af.html",
+      "condition": "new",
+      "price": 67047.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Wrangler 4-Door SAHARA2027 Jeep",
+      "vin": "1C4PJXEGXVW614570",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/78b649d311e1.html",
+      "condition": "new",
+      "price": 73697.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Wrangler 4-Door SAHARA2027 Jeep",
+      "vin": "1C4PJXEG3VW614572",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/ab80aae7c019.html",
+      "condition": "new",
+      "price": 72105.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Wrangler 4-Door SAHARA2027 Jeep",
+      "vin": "1C4PJXEG3VW614569",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/e636adcf1241.html",
+      "condition": "new",
+      "price": 70905.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Wrangler 4-Door SAHARA2027 Jeep",
+      "vin": "1C4PJXEG9VW616603",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/0fec4025514c.html",
+      "condition": "new",
+      "price": 71065.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Wrangler 4-Door WILLYS2027 Jeep",
+      "vin": "1C4PJXDG1VW616600",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/f36255d3a9ac.html",
+      "condition": "new",
+      "price": 64066.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Wrangler 4-Door SAHARA2027 Jeep",
+      "vin": "1C4PJXEG1VW614571",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/e90bcb0575a6.html",
+      "condition": "new",
+      "price": 73697.0,
       "price_currency": "CAD"
     },
     {
       "name": "1500 SPORT2026 Ram",
       "vin": "3C6SRFVP1T4172389",
       "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/33848c548f7b.html",
-      "condition": "new",
-      "price": 69852.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "1500 SPORT2026 Ram",
-      "vin": "3C6SRFVP8T4172390",
-      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/6ba3123ed298.html",
       "condition": "new",
       "price": 69852.0,
       "price_currency": "CAD"
@@ -1355,26 +1459,10 @@
     },
     {
       "name": "1500 RHO2026 Ram",
-      "vin": "1C6SRFUP1TN398665",
-      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/f9e849e6e26d.html",
-      "condition": "new",
-      "price": 122172.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "1500 RHO2026 Ram",
       "vin": "1C6SRFUPXTN398664",
       "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/683d2baa2759.html",
       "condition": "new",
       "price": 122172.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "1500 TUNGSTEN2026 Ram",
-      "vin": "1C6SRFKP2TN233100",
-      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/7397c566d051.html",
-      "condition": "new",
-      "price": 103302.0,
       "price_currency": "CAD"
     },
     {
@@ -1390,7 +1478,7 @@
       "vin": "1C6SRFUP3TN439927",
       "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/373a5f552b44.html",
       "condition": "new",
-      "price": 122983.0,
+      "price": 122992.0,
       "price_currency": "CAD"
     },
     {
@@ -1398,7 +1486,7 @@
       "vin": "1C6SRFLT6TN402952",
       "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/a9f9b39e8e76.html",
       "condition": "new",
-      "price": 89995.0,
+      "price": 90004.0,
       "price_currency": "CAD"
     },
     {
@@ -1406,7 +1494,7 @@
       "vin": "3C6SRFGP8T4165033",
       "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/64f0aaed41aa.html",
       "condition": "new",
-      "price": 63048.0,
+      "price": 59999.0,
       "price_currency": "CAD"
     },
     {
@@ -1414,15 +1502,7 @@
       "vin": "1C6SRFVT3TN420872",
       "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/087f561a2e18.html",
       "condition": "new",
-      "price": 125659.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "1500 SPORT2026 Ram",
-      "vin": "1C6SRFVT2TN420877",
-      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/f0e14dc69be6.html",
-      "condition": "new",
-      "price": 125659.0,
+      "price": 125670.0,
       "price_currency": "CAD"
     },
     {
@@ -1430,7 +1510,7 @@
       "vin": "1C6SRFUP7TN250584",
       "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/d95c901dee04.html",
       "condition": "new",
-      "price": 135943.0,
+      "price": 135954.0,
       "price_currency": "CAD"
     },
     {
@@ -1443,14 +1523,6 @@
     },
     {
       "name": "1500 SPORT2026 Ram",
-      "vin": "1C6SRFVT7TN420874",
-      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/38a146792a99.html",
-      "condition": "new",
-      "price": 124596.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "1500 SPORT2026 Ram",
       "vin": "3C6SRFVP2T4203309",
       "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/2c233207329c.html",
       "condition": "new",
@@ -1458,11 +1530,51 @@
       "price_currency": "CAD"
     },
     {
+      "name": "1500 TUNGSTEN2026 Ram",
+      "vin": "1C6SRFKP7TN363308",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/097db1f46ce6.html",
+      "condition": "new",
+      "price": 98847.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "1500 LIMITED2026 Ram",
+      "vin": "1C6SRFHT9TN421388",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/c88227e13681.html",
+      "condition": "new",
+      "price": 102438.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "1500 LIMITED2026 Ram",
+      "vin": "1C6SRFHT2TN437125",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/4a2a6e5d4fe5.html",
+      "condition": "new",
+      "price": 103038.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "1500 LIMITED2026 Ram",
+      "vin": "1C6SRFHT5TN421386",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/9ffac99f545e.html",
+      "condition": "new",
+      "price": 103038.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "1500 SPORT2026 Ram",
+      "vin": "3C6SRFVP4T4167266",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/2d2f350f27a1.html",
+      "condition": "new",
+      "price": 74747.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "1500 SPORT2027 Ram",
       "vin": "1C6SRFVT6VN555721",
       "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/d4db0979b0f6.html",
       "condition": "new",
-      "price": 92728.0,
+      "price": 90737.0,
       "price_currency": "CAD"
     },
     {
@@ -1470,7 +1582,7 @@
       "vin": "1C6SRFHT2VN581602",
       "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/ff04d5c451d6.html",
       "condition": "new",
-      "price": 119047.0,
+      "price": 115458.0,
       "price_currency": "CAD"
     },
     {
@@ -1478,7 +1590,7 @@
       "vin": "1C6SRFNP4VN574335",
       "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/14c2a7872db8.html",
       "condition": "new",
-      "price": 68898.0,
+      "price": 67907.0,
       "price_currency": "CAD"
     },
     {
@@ -1486,15 +1598,15 @@
       "vin": "1C6SRFVT9VN555714",
       "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/2b54ae6a675d.html",
       "condition": "new",
-      "price": 91983.0,
+      "price": 89992.0,
       "price_currency": "CAD"
     },
     {
-      "name": "1500 WARLOCK2027 Ram",
+      "name": "1500 REBEL2027 Ram",
       "vin": "1C6SRFGT0VN555761",
       "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/308d6425400e.html",
       "condition": "new",
-      "price": 74408.0,
+      "price": 92847.0,
       "price_currency": "CAD"
     },
     {
@@ -1502,7 +1614,7 @@
       "vin": "1C6SRFHT2VN581616",
       "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/c15cdb169bb6.html",
       "condition": "new",
-      "price": 118273.0,
+      "price": 114684.0,
       "price_currency": "CAD"
     },
     {
@@ -1510,7 +1622,7 @@
       "vin": "1C6SRFLT4VN555736",
       "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/1fff7b429daa.html",
       "condition": "new",
-      "price": 93428.0,
+      "price": 91437.0,
       "price_currency": "CAD"
     },
     {
@@ -1518,7 +1630,7 @@
       "vin": "1C6SRFLT1VN555726",
       "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/f044c909065f.html",
       "condition": "new",
-      "price": 92683.0,
+      "price": 89692.0,
       "price_currency": "CAD"
     },
     {
@@ -1526,7 +1638,7 @@
       "vin": "1C6SRFHT6VN581599",
       "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/20d4716c760b.html",
       "condition": "new",
-      "price": 118273.0,
+      "price": 114684.0,
       "price_currency": "CAD"
     },
     {
@@ -1610,14 +1722,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "1500 LIMITED2027 Ram",
-      "vin": "1C6SRFHT0VN581601",
-      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/cff7e6d515dc.html",
-      "condition": "new",
-      "price": 119047.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "1500 SPORT2027 Ram",
       "vin": "1C6SRFVT5VN581596",
       "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/0f27171622e7.html",
@@ -1647,14 +1751,6 @@
       "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/3903bc018a90.html",
       "condition": "new",
       "price": 119167.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "1500 LIMITED2027 Ram",
-      "vin": "1C6SRFHT8VN581605",
-      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/d31ae5af4088.html",
-      "condition": "new",
-      "price": 119047.0,
       "price_currency": "CAD"
     },
     {
@@ -1727,14 +1823,6 @@
       "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/bc6b9161482f.html",
       "condition": "new",
       "price": 92628.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "1500 LIMITED2027 Ram",
-      "vin": "1C6SRFHT6VN581604",
-      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/c1da71f9c676.html",
-      "condition": "new",
-      "price": 119047.0,
       "price_currency": "CAD"
     },
     {
@@ -1898,27 +1986,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "1500 LIMITED2027 Ram",
-      "vin": "1C6SRFHTXVN568449",
-      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/3429e825929a.html",
-      "condition": "new",
-      "price": 119058.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "1500 LONGHORN2027 Ram",
       "vin": "1C6SRFHTXVN568452",
       "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/4fa9b36b3b5d.html",
       "condition": "new",
       "price": 113616.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "1500 LIMITED2027 Ram",
-      "vin": "1C6SRFHT9VN581600",
-      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/abb4094733e2.html",
-      "condition": "new",
-      "price": 119058.0,
       "price_currency": "CAD"
     },
     {
@@ -2050,6 +2122,86 @@
       "price_currency": "CAD"
     },
     {
+      "name": "1500 SPORT2027 Ram",
+      "vin": "3C6SRFVPXV4531547",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/d9621c17fd50.html",
+      "condition": "new",
+      "price": 92357.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "1500 REBEL2027 Ram",
+      "vin": "1C6SRFLT7VN653823",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/401695f95afa.html",
+      "condition": "new",
+      "price": 91927.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "1500 REBEL2027 Ram",
+      "vin": "1C6SRFLT9VN653077",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/5d36b67831bb.html",
+      "condition": "new",
+      "price": 91927.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "1500 REBEL2027 Ram",
+      "vin": "1C6SRFLT9VN653824",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/c91d049b0962.html",
+      "condition": "new",
+      "price": 92672.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "1500 EXPRESS2027 Ram",
+      "vin": "1C6SRFGT4VN653756",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/69213b863866.html",
+      "condition": "new",
+      "price": 75682.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "1500 EXPRESS2027 Ram",
+      "vin": "1C6SRFGT8VN653758",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/f42133eccb41.html",
+      "condition": "new",
+      "price": 73096.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "1500 SPORT2027 Ram",
+      "vin": "3C6SRFVP3V4534774",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/a719d85be99f.html",
+      "condition": "new",
+      "price": 87327.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "1500 SPORT2027 Ram",
+      "vin": "3C6SRFVP5V4534775",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/9d8092444a85.html",
+      "condition": "new",
+      "price": 88072.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "1500 EXPRESS2027 Ram",
+      "vin": "1C6SRFGT6VN653757",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/2342db500028.html",
+      "condition": "new",
+      "price": 72995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "1500 SPORT2027 Ram",
+      "vin": "3C6SRFVP7V4534776",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/96773d84bcbd.html",
+      "condition": "new",
+      "price": 85532.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2500 LARAMIE2026 Ram",
       "vin": "3C63R5FL6TG264347",
       "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/6f0cf67ae23e.html",
@@ -2074,11 +2226,43 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2500 TRADESMAN2027 Ram",
+      "vin": "3C63R5HL8VG438046",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/3d90872a1277.html",
+      "condition": "new",
+      "price": 91837.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2500 BIG HORN2027 Ram",
+      "vin": "3C63R5DL8VG438263",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/1edace7ba731.html",
+      "condition": "new",
+      "price": 97937.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2500 BLACK EXPRESS2027 Ram",
+      "vin": "3C63R5CL3VG438303",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/8a36f6731ae8.html",
+      "condition": "new",
+      "price": 93837.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "3500 LIMITED2026 Ram",
       "vin": "3C63RRPL6TG240006",
       "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/5c4e15c8bfe7.html",
       "condition": "new",
       "price": 108008.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "3500 LARAMIE2027 Ram",
+      "vin": "3C63R3EJ4VG369217",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/new/9b50f2119511.html",
+      "condition": "new",
+      "price": 108795.0,
       "price_currency": "CAD"
     }
   ]
