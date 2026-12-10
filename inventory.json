@@ -1,26 +1,14 @@
 {
   "dealership": "Vaughan Chrysler",
-  "generated_at": "2026-12-10T08:58:37",
-  "vehicle_count": 296,
+  "generated_at": "2026-12-10T09:09:50",
+  "vehicle_count": 289,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
     {
-      "name": "MDX AWD2016 Acura",
-      "vin": "5FRYD4H48GB508331",
-      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/used/7d9c0e05a13a.html",
-      "condition": "used"
-    },
-    {
       "name": "Equinox Premier AWD2020 Chevrolet",
       "vin": "2GNAXXEV1L6165202",
       "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/used/343e5ed9f5cb.html",
-      "condition": "used"
-    },
-    {
-      "name": "Durango GT Plus AWD2026 Dodge",
-      "vin": "1C4SDJCT0TC166465",
-      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/used/bdfdec07c950.html",
       "condition": "used"
     },
     {
@@ -30,21 +18,21 @@
       "condition": "used"
     },
     {
-      "name": "Savana 35002019 GMC",
-      "vin": "1GD07RFP6K1212141",
-      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/used/d19bda7c196b.html",
+      "name": "Sierra 1500 Elevation2024 GMC",
+      "vin": "3GTUUCED9RG305153",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/used/da9b299e24e6.html",
       "condition": "used"
     },
     {
-      "name": "Odyssey EXL Res2020 Honda",
-      "vin": "5FNRL6H61LB501723",
-      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/used/3c29ef7288f5.html",
+      "name": "Sierra 1500 Elevation2024 GMC",
+      "vin": "1GTUUCED1RZ299686",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/used/9b2d8ff5f00b.html",
       "condition": "used"
     },
     {
-      "name": "Tucson SEL AWD2025 Hyundai",
-      "vin": "3KMJBCDE8SE024432",
-      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/used/899c2fd7280e.html",
+      "name": "Civic Sport Touring2026 Honda",
+      "vin": "2HGFE4F82TH007274",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/used/4f282c90510d.html",
       "condition": "used"
     },
     {
@@ -54,9 +42,9 @@
       "condition": "used"
     },
     {
-      "name": "QX60 AUTOGRAPH AWD2023 Infiniti",
-      "vin": "5N1DL1HU5PC346992",
-      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/used/c5d022bceb8f.html",
+      "name": "Cherokee North2019 Jeep",
+      "vin": "1C4PJLCB4KD193257",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/used/8dc7fdad0c04.html",
       "condition": "used"
     },
     {
@@ -66,9 +54,21 @@
       "condition": "used"
     },
     {
+      "name": "Cherokee Trailhawk2022 Jeep",
+      "vin": "1C4PJMBX3ND515264",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/used/cf1b2d139793.html",
+      "condition": "used"
+    },
+    {
       "name": "Cherokee Laredo2026 Jeep",
       "vin": "3C4PJMB22TT217266",
       "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/used/b5f1425623e8.html",
+      "condition": "used"
+    },
+    {
+      "name": "Compass Limited2018 Jeep",
+      "vin": "3C4NJDCB0JT420725",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/used/73dde4199de2.html",
       "condition": "used"
     },
     {
@@ -85,20 +85,8 @@
     },
     {
       "name": "Compass Limited2026 Jeep",
-      "vin": "3C4NJDCN6TT161607",
-      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/used/f56f455e5057.html",
-      "condition": "used"
-    },
-    {
-      "name": "Compass Limited2026 Jeep",
       "vin": "3C4NJDCN5TT170489",
       "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/used/4dc86d682db4.html",
-      "condition": "used"
-    },
-    {
-      "name": "Compass Limited2026 Jeep",
-      "vin": "3C4NJDCN6TT161557",
-      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/used/eb18b0834c15.html",
       "condition": "used"
     },
     {
@@ -108,27 +96,29 @@
       "condition": "used"
     },
     {
-      "name": "Compass Limited2026 Jeep",
-      "vin": "3C4NJDCN6TT248004",
-      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/used/572853f0d785.html",
+      "name": "Gladiator Sport2020 Jeep",
+      "vin": "1C6HJTAG9LL154147",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/used/6ebe3b0f214f.html",
       "condition": "used"
     },
     {
-      "name": "Compass Limited2026 Jeep",
-      "vin": "3C4NJDCN5TT170413",
-      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/used/050f5a838279.html",
+      "name": "Grand Cherokee 4x4 Limited2015 Jeep",
+      "vin": "1C4RJFBG1FC651615",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/used/d47cb2b6bc04.html",
+      "condition": "used",
+      "price": 14995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Grand Cherokee Limited2016 Jeep",
+      "vin": "1C4RJFBG3GC309455",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/used/3db0a2bc4ecd.html",
       "condition": "used"
     },
     {
-      "name": "Grand Cherokee L Summit2021 Jeep",
-      "vin": "1C4RJKEG6M8165743",
-      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/used/af03e6d55f1e.html",
-      "condition": "used"
-    },
-    {
-      "name": "Grand Cherokee L Overland2022 Jeep",
-      "vin": "1C4RJKDG3N8610166",
-      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/used/d84712713334.html",
+      "name": "Grand Cherokee Limited2023 Jeep",
+      "vin": "1C4RJHBG0PC539580",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/used/9beacc01850c.html",
       "condition": "used"
     },
     {
@@ -144,15 +134,21 @@
       "condition": "used"
     },
     {
-      "name": "Wrangler Sahara2021 Jeep",
-      "vin": "1C4HJXEG3MW865157",
-      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/used/6947477d2415.html",
+      "name": "Wrangler Sahara Altitude2021 Jeep",
+      "vin": "1C4HJXEN7MW567869",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/used/110740c54773.html",
       "condition": "used"
     },
     {
-      "name": "Wrangler Sahara2021 Jeep",
-      "vin": "1C4HJXEG6MW685297",
-      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/used/0ea360bbc950.html",
+      "name": "Wrangler Rubicon2021 Jeep",
+      "vin": "1C4HJXCN0MW522601",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/used/a878c5155812.html",
+      "condition": "used"
+    },
+    {
+      "name": "Wrangler Rubicon2023 Jeep",
+      "vin": "1C4HJXFN1PW695303",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/used/0bc461808658.html",
       "condition": "used"
     },
     {
@@ -175,20 +171,8 @@
     },
     {
       "name": "Wrangler Sahara2026 Jeep",
-      "vin": "1C4PJXEN4TW157556",
-      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/used/510bd3f00215.html",
-      "condition": "used"
-    },
-    {
-      "name": "Wrangler Sahara2026 Jeep",
       "vin": "1C4PJXEN8TW163523",
       "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/used/607e645d9184.html",
-      "condition": "used"
-    },
-    {
-      "name": "Wrangler Sahara2026 Jeep",
-      "vin": "1C4PJXEN9TW157598",
-      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/used/26ef9e91c9e6.html",
       "condition": "used"
     },
     {
@@ -240,21 +224,9 @@
       "condition": "used"
     },
     {
-      "name": "GLE350 4MATIC2023 Mercedes-Benz",
-      "vin": "4JGFB4KB3PA847962",
-      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/used/b0150a1b6a39.html",
-      "condition": "used"
-    },
-    {
-      "name": "1500 LONGHORN2019 Ram",
-      "vin": "1C6SRFKT1KN868370",
-      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/used/859db1fe9bbd.html",
-      "condition": "used"
-    },
-    {
-      "name": "1500 Rebel2020 Ram",
-      "vin": "1C6SRFLT9LN188474",
-      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/used/f67af94e1a14.html",
+      "name": "1500 Laramie Night Edition2020 Ram",
+      "vin": "1C6SRFJT7LN272084",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/used/1b4dcc592d36.html",
       "condition": "used"
     },
     {
@@ -270,9 +242,9 @@
       "condition": "used"
     },
     {
-      "name": "1500 SXT2024 Ram",
-      "vin": "1C6SRFNT5RN167790",
-      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/used/a4c2d76048c0.html",
+      "name": "1500 Classic Express2023 Ram",
+      "vin": "1C6RR7KTXPS521813",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/used/88250854f5a0.html",
       "condition": "used"
     },
     {
@@ -294,27 +266,15 @@
       "condition": "used"
     },
     {
-      "name": "3500 Big Horn2022 Ram",
-      "vin": "3C63R3DLXNG211712",
-      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/used/c7faf9145dd4.html",
+      "name": "2500 Laramie Night Edition2023 Ram",
+      "vin": "3C6UR5FL9PG574955",
+      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/used/a962c824dfec.html",
       "condition": "used"
     },
     {
       "name": "3500 Tradesman2022 Ram",
       "vin": "3C63R3CLXNG214255",
       "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/used/9c459fc62dc9.html",
-      "condition": "used"
-    },
-    {
-      "name": "ProMaster Cargo Van Tradesman 15002025 Ram",
-      "vin": "3C6LRVNG5SE500145",
-      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/used/64a06c44e915.html",
-      "condition": "used"
-    },
-    {
-      "name": "RAV4 Hybrid XLE AWD2022 Toyota",
-      "vin": "2T3R1RFV8NC275972",
-      "url": "https://willyml1979-dotcom.github.io/vaughan-chrysler-mirror/used/ad41386a6847.html",
       "condition": "used"
     },
     {
